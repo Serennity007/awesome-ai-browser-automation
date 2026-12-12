@@ -7,11 +7,12 @@
 A curated map of the tools that let software drive a browser — web agents, computer-use APIs, cloud browsers, MCP bridges, and the benchmarks that keep their claims honest.
 
 <p align="center">
-  <a href="https://github.com/Serennity007/awesome-ai-browser-automation/stargazers"><img src="https://img.shields.io/github/stars/Serennity007/awesome-ai-browser-automation?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/Serennity007/awesome-ai-browser-automation"><img src="https://img.shields.io/github/stars/Serennity007/awesome-ai-browser-automation?style=flat-square" alt="Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square" alt="Updated 2026-12-12">
   <img src="https://img.shields.io/badge/entries-56-lightgrey?style=flat-square" alt="56 entries">
+  <a href="https://github.com/Serennity007/awesome-ai-browser-automation/actions/workflows/link-check.yml"><img src="https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-browser-automation/link-check.yml?style=flat-square&label=link%20check" alt="link check"></a>
 </p>
 
 ## Why now
@@ -153,6 +154,8 @@ Every URL in both READMEs was requested on **2026-12-12** and the HTTP status re
 Limitations, stated plainly: a `200` proves a page exists today, not that a product is good, maintained or secure. Star counts change daily and are deliberately not used as a ranking here. Deprecated products are removed rather than left with a quiet "archived" note; if a row disappears, its link went dead or the product no longer exists.
 
 Nothing on this list is a paid placement. There are no affiliate, tracking or referral links, and no vendor can buy a row.
+
+- **This page re-checks itself.** The [`link-check`](.github/workflows/link-check.yml) GitHub Action re-requests every link here every Monday and on README changes; a red run means a link died and is queued for repair.
 
 ## Pitfalls & safety boundaries
 

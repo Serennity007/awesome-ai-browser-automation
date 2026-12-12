@@ -7,11 +7,12 @@
 一份把"让程序操作浏览器"讲清楚的地图：Web Agent、Computer Use API、云浏览器、MCP 桥接，以及用来校准它们真实水平的评测基准。
 
 <p align="center">
-  <a href="https://github.com/Serennity007/awesome-ai-browser-automation/stargazers"><img src="https://img.shields.io/github/stars/Serennity007/awesome-ai-browser-automation?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/Serennity007/awesome-ai-browser-automation"><img src="https://img.shields.io/github/stars/Serennity007/awesome-ai-browser-automation?style=flat-square" alt="Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square" alt="更新于 2026-12-12">
   <img src="https://img.shields.io/badge/entries-56-lightgrey?style=flat-square" alt="56 个条目">
+  <a href="https://github.com/Serennity007/awesome-ai-browser-automation/actions/workflows/link-check.yml"><img src="https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-browser-automation/link-check.yml?style=flat-square&label=link%20check" alt="link check"></a>
 </p>
 
 ## 为什么是现在
@@ -153,6 +154,8 @@
 局限也说清楚：`200` 只证明这个页面今天还在，不证明产品好用、还在维护、或足够安全。Star 数每天都在变，所以本清单不用它排序。已废弃的产品直接删掉，而不是留一句含糊的"已归档"；某一行消失，通常意味着链接失效或产品已不存在。
 
 本清单没有任何付费收录，也没有返利、追踪或推荐链接，厂商买不到一行位置。
+
+- **本页会自检。** [`link-check`](.github/workflows/link-check.yml) GitHub Action 每周一和 README 变更时重新请求所有链接；变红说明有链接失效、等待修复。
 
 ## 避坑与安全边界
 
