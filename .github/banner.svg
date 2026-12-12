@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-label="Awesome AI Browser Automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070b16"/>
+      <stop offset="1" stop-color="#0d1026"/>
+    </linearGradient>
+    <linearGradient id="title" x1="80" y1="110" x2="780" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="translate(160 30) rotate(35) scale(430 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="translate(1090 330) rotate(-140) scale(470 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#9bb8ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <rect width="1200" height="340" fill="url(#glow1)"/>
+  <rect width="1200" height="340" fill="url(#glow2)"/>
+  <rect width="1200" height="3" fill="url(#accent)"/>
+
+  <path d="M0 296 L1200 206" stroke="url(#accent)" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M0 308 L1200 218" stroke="url(#accent)" stroke-opacity="0.09" stroke-width="1"/>
+
+  <circle cx="1052" cy="118" r="64" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="1052" cy="118" r="88" stroke="url(#accent)" stroke-opacity="0.14" stroke-width="1"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <g transform="translate(80 54)">
+      <rect width="183" height="30" rx="15" fill="#a78bfa" fill-opacity="0.10" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="16" y="20" fill="#a78bfa" font-size="13" font-weight="700" letter-spacing="2">WEB AGENTS · 2026</text>
+    </g>
+    <text x="80" y="164" fill="url(#title)" font-size="54" font-weight="800" letter-spacing="-1">Awesome AI Browser Automation</text>
+    <text x="80" y="210" fill="#9fb0d0" font-size="21">Web agents, computer use and the browser infrastructure behind them</text>
+    <text x="80" y="266" fill="#6f819f" font-size="15" letter-spacing="1.5">TOOLS 56 · PROMPTS 12 · LINKS CHECKED 2026-12-12</text>
+    <text x="1120" y="306" fill="#47536b" font-size="15" text-anchor="end">github.com/Serennity007/awesome-ai-browser-automation</text>
+  </g>
+</svg>
